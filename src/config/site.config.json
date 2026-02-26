@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "NightCity Roleplay - Premium GTA V FiveM RP Server",
-    "shortTitle": "NightCity RP",
+    "title": "KILLTIME NYC Premium GTA V FiveM RP Server",
+    "shortTitle": "KTNYC RP",
     "description": "Join the most immersive GTA V FiveM roleplay server. Custom framework, active community, realistic economy, and endless roleplay possibilities. Apply for whitelist today!",
     "keywords": [
       "FiveM", 
@@ -16,18 +16,18 @@
     ],
     "ogImage": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1200&h=630&fit=crop",
     "twitterCard": "summary_large_image",
-    "twitterHandle": "@nightcityrp",
+    "twitterHandle": "@killtimenyc",
     "favicon": "/favicon.ico",
     "themeColor": "#4A7C4E",
     "locale": "en_US",
-    "url": "https://nightcity-rp.com"
+    "url": "https://killtime-nyc.com"
   },
   "legal": {
-    "companyName": "NightCity Roleplay",
-    "email": "contact@nightcity-rp.com",
-    "privacyEmail": "privacy@nightcity-rp.com",
-    "dpoEmail": "dpo@nightcity-rp.com",
-    "supportEmail": "support@nightcity-rp.com",
+    "companyName": "KILLTIME NYC",
+    "email": "contact@killtime-nyc.com",
+    "privacyEmail": "privacy@killtime-nyc.com",
+    "dpoEmail": "dpo@killtime-nyc.com",
+    "supportEmail": "support@killtime-nyc.com",
     "lastUpdated": "2025-01-01",
     "minAge": 18,
     "copyrightYear": 2025,
@@ -40,16 +40,16 @@
     }
   },
   "server": {
-    "name": "NightCity Roleplay",
-    "shortName": "NCRP",
+    "name": "KILLTIME NYC",
+    "shortName": "KTNYC",
     "tagline": "Where Legends Are Written",
     "slogan": "Every Story. Every Choice. Every Moment.",
     "description": "Experience cinematic storytelling in Los Santos. Shape your narrative, build your empire, and become a legend in the most immersive roleplay environment.",
-    "ip": "play.nightcity-rp.com",
+    "ip": "play.killtime-nyc.com",
     "port": "30120",
-    "discord": "https://discord.gg/fourtwenty",
+    "discord": "https://discord.gg/KTNYC",
     "maxPlayers": 256,
-    "location": "Los Santos",
+    "location": "NEW YORK CITY",
     "language": "English",
     "logo": {
       "type": "text",
@@ -73,12 +73,12 @@
   },
   "images": {
     "hero": {
-      "loadingBackground": "https://www.rockstargames.com/VI/_next/image?url=%2FVI%2F_next%2Fstatic%2Fmedia%2FCal_Hampton_landscape.b1bc01a4.jpg&w=3840&q=75",
-      "mainBackground": "https://gaming-cdn.com/images/products/186/screenshot/grand-theft-auto-v-pc-spiel-rockstar-wallpaper-4.jpg?v=1744367958"
+      "loadingBackground": "https://r2.fivemanage.com/xhx4OUwzO0JzxTls4ETAz/image.png",
+      "mainBackground": "https://r2.fivemanage.com/xhx4OUwzO0JzxTls4ETAz/image.png"
     },
     "defaults": {
-      "teamAvatar": "https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=400&h=400&fit=crop",
-      "galleryThumbnail": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&h=400&fit=crop"
+      "teamAvatar": "https://r2.fivemanage.com/xhx4OUwzO0JzxTls4ETAz/image.png",
+      "galleryThumbnail": "https://r2.fivemanage.com/xhx4OUwzO0JzxTls4ETAz/image.png"
     }
   },
   "ui": {
@@ -584,43 +584,13 @@
   ],
   "team": [
     {
-      "id": "john-doe",
-      "name": "John 'Boss' Doe",
+      "id": "Tdog-Dwyer",
+      "name": "Tdog",
       "role": "Server Owner",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop",
+      "avatar": "https://r2.fivemanage.com/xhx4OUwzO0JzxTls4ETAz/IMG_5294.jpg",
       "discord": "bigboss",
-      "description": "Founder and visionary leader of NightCity Roleplay",
+      "description": "Founder and visionary leader of Killtime nyc Semi RP. Dedicated to creating an immersive and dynamic roleplay experience for the community.",
       "badge": "FOUNDER",
-      "status": "active"
-    },
-    {
-      "id": "jane-smith",
-      "name": "Jane 'Control' Smith",
-      "role": "Head Administrator",
-      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
-      "discord": "control",
-      "description": "Ensuring server integrity and exceptional player experiences",
-      "badge": "ADMIN",
-      "status": "active"
-    },
-    {
-      "id": "mike-wilson",
-      "name": "Mike 'Tech' Wilson",
-      "role": "Lead Developer",
-      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
-      "discord": "techguy",
-      "description": "Lead technical architect creating innovative gameplay systems",
-      "badge": "DEV",
-      "status": "active"
-    },
-    {
-      "id": "sarah-jones",
-      "name": "Sarah 'Peace' Jones",
-      "role": "Senior Moderator",
-      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop",
-      "discord": "peacekeeper",
-      "description": "Community liaison and conflict resolution specialist",
-      "badge": "MOD",
       "status": "active"
     }
   ],
@@ -630,17 +600,17 @@
     "refreshInterval": 30000
   },
   "social": {
-    "discord": "https://discord.gg/fourtwenty",
-    "twitter": "https://twitter.com/nightcityrp",
-    "youtube": "https://youtube.com/@nightcityrp",
-    "tiktok": "https://tiktok.com/@nightcityrp",
-    "instagram": "https://instagram.com/nightcityrp",
-    "twitch": "https://twitch.tv/nightcityrp",
+    "discord": "https://discord.gg/KTNYC",
+    "twitter": "https://twitter.com/killtimenyc",
+    "youtube": "https://youtube.com/@killtimenyc",
+    "tiktok": "https://tiktok.com/@killtimenyc",
+    "instagram": "https://instagram.com/killtimenyc",
+    "twitch": "https://twitch.tv/killtimenyc",
     "teamspeak": null,
     "forum": null
   },
   "whitelist": {
-    "enabled": true,
+    "enabled": false  ,
     "applicationUrl": "https://apply.nightcity-rp.com",
     "requirements": [
       "Minimum age of 16 years",
@@ -656,7 +626,7 @@
     ]
   },
   "donations": {
-    "enabled": true,
+    "enabled": false,
     "currency": "USD",
     "paypalUrl": "https://paypal.me/nightcityrp",
     "packages": [
@@ -688,7 +658,7 @@
     "showSocialLinks": true,
     "showLegalLinks": true,
     "showServerStats": true,
-    "copyright": "© 2025 NightCity Roleplay. All rights reserved.",
+    "copyright": "© 2025 KTNYC Roleplay. All rights reserved.",
     "disclaimer": "Not affiliated with Rockstar Games or Take-Two Interactive."
   }
 }
